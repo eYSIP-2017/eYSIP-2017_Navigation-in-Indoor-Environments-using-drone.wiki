@@ -25,7 +25,7 @@ git clone https://github.com/pal-robotics/aruco_ros
 ```
 And yes, its hydro-devel for pal_vision_segmentation.
   
-You are now ready to detect ArUco markers in simulation and in the physical world. Please go to finishing up the installation if you want just this part. You can get the instructions to run ArUco detection in the ArUco detection section.
+You are now ready to detect ArUco markers in simulation and in the physical world. Please go to [finishing up the installation](#finishing-up-the-installation) if you want just this part. You can get the instructions to run ArUco detection in the ArUco detection section.
 ***
 ### Installing the navigation package
 This includes the teleoperation using a keyboard, interface to tune PID for alignment to ArUco.
@@ -33,7 +33,7 @@ This includes the teleoperation using a keyboard, interface to tune PID for alig
 cd ~/catkin_ws/src
 git clone https://github.com/eYSIP-2017/eYSIP-2017_Navigation-in-Indoor-Environments-using-drone.git
 ```
-After finishing up the installation visit the respective pages for their information.
+After [finishing up the installation](#finishing-up-the-installation) visit the respective pages for their information.
 ***
 ### Finishing up the installation
 ```
