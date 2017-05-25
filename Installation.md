@@ -14,7 +14,7 @@ git clone https://github.com/dougvk/tum_simulator
 ```
 NOTE: This is the version of tum_simulator that works with indigo.
   
-You are now ready to simulate the drone in Gazebo. Please go to finishing up the installation if you want just this part. You can get the instructions to simulate in the base simulation section.
+You are now ready to simulate the drone in Gazebo. Please go to finishing up the installation if you want just this part. You can get the instructions to simulate in [[ Setting up the simulator|Setting up the simulator]] section.
 ***
 ### Installing packages for ArUco marker detection
 ```
