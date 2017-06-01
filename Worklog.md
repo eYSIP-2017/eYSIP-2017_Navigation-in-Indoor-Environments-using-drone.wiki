@@ -19,6 +19,16 @@
 5. Starting literature review on autonomous navigation
 ***
 # Balaji Gorantla
-### 30<sup>th</sup> May 2017
-1. jj
-2. jlj
+### 30<sup>th</sup> May 2017 
+1. PID tuning
+2. Getting the drone to follow an ArUco marker
+3. Understanding Rviz 
+4. Controlling drone in tumsimulator and viewing the result in Rviz
+
+### 31<sup>th</sup> June 2017
+1. Fine tuned PID values
+2. Understanding the concepts of ROS
+
+### 01<sup>th</sup> June 2017
+1. Completed Task-1 in Explorer BOT 
+
