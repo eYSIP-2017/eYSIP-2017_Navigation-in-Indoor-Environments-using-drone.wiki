@@ -5,11 +5,16 @@
 3. Built node to log PID error. (TODO: take logging as a param and do it on the same node)
 4. Tuning PID values.
   
-### 31<sup>th</sup> May 2017
+### 31<sup>st</sup> May 2017
 1. Fine tuned PID values.
 2. Getting the drone to follow an ArUco marker.
-3. Setup turtlebot in gazebo.
-4. Setup willowgarage map in gazebo.
+3. Setup Turtlebot in Gazebo.
+4. Setup willowgarage map in Gazebo.
+
+### 1<sup>st</sup> June 2017
+1. Setup Octomap
+2. Create a 3D map of willow garage map using turtlebot and octomap
+3. Storage and visualisation of octomap in Rviz
 ***
 # Balaji Gorantla
 ### 30<sup>th</sup> May 2017
