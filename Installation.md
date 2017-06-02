@@ -35,6 +35,11 @@ git clone https://github.com/eYSIP-2017/eYSIP-2017_Navigation-in-Indoor-Environm
 ```
 After [finishing up the installation](#finishing-up-the-installation) visit the respective pages for their information.
 ***
+### Installing MoveIt!
+```
+sudo apt install ros-indigo-moveit
+```
+***
 ### Finishing up the installation
 ```
 cd ~/catkin_ws
