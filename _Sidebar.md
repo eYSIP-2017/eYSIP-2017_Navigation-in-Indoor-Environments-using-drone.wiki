@@ -3,3 +3,10 @@
 3. ArUco marker based stabalisation using PID
     1. [[Setting up the simulator|Setting up the simulator]]
     1. [[ArUco marker pose detection|ArUco marker pose detection]]
+4. [[Setup ArUco mapping package|Setup ArUco mapping package]]
+5. [[Emulating AR drone 2 in Rviz|Emulating AR drone 2 in Rviz]]
+6. Mapping a simulated environment using Turtlebot and octomap
+    1. [[Turtlebot setup Gazebo ROS|Turtlebot setup Gazebo ROS]]
+    2. [[Creating 3D octomaps using Turtlebot|Creating 3D octomaps using Turtlebot]]
+7. [[Setup MoveIt! for Drone|Setup MoveIt! for Drone]]
+8. [[Worklog|Worklog]]
