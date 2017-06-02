@@ -25,10 +25,17 @@
 3. Understanding Rviz 
 4. Controlling drone in tumsimulator and viewing the result in Rviz
 
-### 31<sup>th</sup> June 2017
+### 31<sup>st</sup> June 2017
 1. Fine tuned PID values
 2. Understanding the concepts of ROS
 
-### 01<sup>th</sup> June 2017
+### 01<sup>st</sup> June 2017
 1. Completed Task-1 in Explorer BOT 
+2. Setup Turtlebot in Gazebo
+3. Setup willow Garage in Gazebo
+
+### 02<sup>nd</sup> June 2017
+1. Setup Octomap
+2. Loading .bt file in octomap and visualising it in Rviz
+
 
