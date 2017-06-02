@@ -16,6 +16,7 @@ NOTE: This is the version of tum_simulator that works with indigo.
   
 You are now ready to simulate the drone in Gazebo. Please go to [finishing up the installation](#finishing-up-the-installation) if you want just this part. You can get the instructions to simulate in [[ Setting up the simulator|Setting up the simulator]] section.
 ***
+<a name="aruco"></a>
 ### Installing packages for ArUco marker detection
 ```
 cd ~/catkin_ws/src
