@@ -31,7 +31,7 @@
 3. Understanding Rviz 
 4. Controlling drone in tum simulator and viewing the result in Rviz
 
-### 31<sup>st</sup> June 2017
+### 31<sup>st</sup> May 2017
 1. Fine tuned PID values
 2. Understanding the concepts of ROS
 
@@ -43,5 +43,20 @@
 ### 02<sup>nd</sup> June 2017
 1. Setup Octomap
 2. Loading .bt file in octomap and visualising it in Rviz
+
+### 03<sup>rd</sup> June 2017
+1. Create a 3D map of willow garage map using Turtlebot and octomap
+2. Storage and visualization of octomap in Rviz
+3. Emulating AR drone in Rviz
+4. Starting literature review on autonomous navigation
+
+### 05<sup>th</sup> June 2017
+1. Decided to implement navigation of drone using MoveIt! package
+2. Study of MoveIt! package.
+3. Prepared presentation for first project preview
+
+### 06<sup>th</sup> June 2017
+1. Presentation for first project preview
+2. Setup the config for a drone in MoveIt! 
 
 
