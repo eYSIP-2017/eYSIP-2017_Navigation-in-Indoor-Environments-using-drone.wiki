@@ -59,4 +59,7 @@
 1. Presentation for first project preview
 2. Setup the config for a drone in MoveIt! 
 
+### 07<sup>th</sup> June 2017
+1. 
+
 
