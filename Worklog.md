@@ -60,6 +60,8 @@
 2. Setup the config for a drone in MoveIt! 
 
 ### 07<sup>th</sup> June 2017
-1. 
+1. Setup tum_ardrone and PTAM
+2. Tracking and Mapping through PTAM
+3. Started working with Moveit!
 
 
