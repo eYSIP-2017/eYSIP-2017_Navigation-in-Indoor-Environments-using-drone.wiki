@@ -1,4 +1,5 @@
-In-order to align the drone with the ArUco marker we need to have a fine tuned PID.
+In-order to align the drone with the ArUco marker we need to have a good controller. In our project we are using PID controller for the making the system stable.  
+
 The PID control scheme is named after its three correcting terms, whose sum constitutes the manipulated variable. The proportional, integral, and derivative terms are summed to calculate the output of the PID controller. Defining u(t) as the controller output, the final form of the PID algorithm is:
 
 u(t) = P + I + D
@@ -19,9 +20,16 @@ where,
 
 
 
-Kp is the proportional gain, a tuning parameter,
-Ki is the integral gain, a tuning parameter,
-Kd is the derivative gain, a tuning parameter.
+_Kp is the proportional gain, a tuning parameter_,
+
+_Ki is the integral gain, a tuning parameter_,
+
+_Kd is the derivative gain, a tuning parameter_,
+  
+_Input is the distance between the drone position and ArUco marker which was given by the ArUco marker_,
+  
+_Set-point is the target pose that is the distance that drone has to make with the ArUco marker_.
+
 
  A PID controller continuously calculates an _error value e(t)_ as the difference between a desired set-point and a measured process variable and applies a correction based on proportional, integral, and derivative terms.
 
@@ -41,10 +49,10 @@ Firstly, we set the Kd value. We gave some random value(0.1) and checked the sys
 
 In our project we have 4 parameters to which we have to set the PID values. Those are, 3-translation parameters (X, Y, Z) and one rotational parameter (Yaw). We set the PID values for all the 4 parameters and our PID values are:  
  
-For X: Kp = 0.3; Ki = 0.05; Kd = 0.4;  
+For X:     _Kp = 0.3; Ki = 0.05; Kd = 0.4_;  
 
-For Y: Kp = 0.3; Ki = 0.05; Kd = 0.4;  
+For Y:     _Kp = 0.3; Ki = 0.05; Kd = 0.4_;  
 
-For Z: Kp = 1; Ki = 0.1; Kd = 1;  
+For Z:     _Kp = 1; Ki = 0.1; Kd = 1_;  
 
-For Yaw: Kp = 0.6; Ki = 0.1; Kd = 0.05;  
+For Yaw:   _Kp = 0.6; Ki = 0.1; Kd = 0.05_;  
