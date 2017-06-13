@@ -72,7 +72,7 @@
 2. Detecting marker_id and poses of drone in simulator
 
 ### 10<sup>th</sup> June 2017
-1. Writing a code to navigate a drone autonomously using markers in simulator
+1. Writing a code to navigate a drone autonomously using markers in simulator and in real world
 
 ### 12<sup>th</sup> June 2017
 1. Tested the code in simulator
