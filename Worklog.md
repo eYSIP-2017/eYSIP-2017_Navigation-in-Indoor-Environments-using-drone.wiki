@@ -62,6 +62,27 @@
 ### 07<sup>th</sup> June 2017
 1. Setup tum_ardrone and PTAM
 2. Tracking and Mapping through PTAM
-3. Started working with Moveit!
+
+### 08<sup>th</sup> June 2017
+1. Started working with Moveit!
+
+### 09<sup>th</sup> June 2017
+1. Setup aruco_mapping
+2. Navigating drone by giving different coordinates
+2. Detecting marker_id and poses of drone in simulator
+
+### 10<sup>th</sup> June 2017
+1. Writing a code to navigate a drone autonomously using markers in simulator
+
+### 12<sup>th</sup> June 2017
+1. Tested the code in simulator
+2. Drone is moving successfully in simulation using markers
+
+### 13<sup>th</sup> June 2017
+1.Testing the code to move the drone in real world using markers
+2.Fine tuned PID values
+
+
+
 
 
