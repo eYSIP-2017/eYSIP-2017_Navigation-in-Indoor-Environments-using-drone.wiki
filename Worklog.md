@@ -79,8 +79,8 @@
 2. Drone is moving successfully in simulation using markers
 
 ### 13<sup>th</sup> June 2017
-1.Testing the code to move the drone in real world using markers
-2.Fine tuned PID values
+1. Testing the code to move the drone in real world using markers
+2. Fine tuned PID values
 
 
 
