@@ -71,7 +71,9 @@ In order to achieve successful mapping, every time when a new marker is detected
 
 Since this package uses OpenCV, which is a huge library  and it also runs ros visualiser, aruco-mapping and image_view, it is computationally expensive. Because of that you might face the problems like there will be delay in detecting the markers.  
 
- 
+We used aruco markers to guide the drone to move from one place to another and we used PID controller for that. The derivative term in PID requires continuous function for the computation. But the detection is not continuous using this package. Because of that motion with PID controller won't be much smooth using this package.
+   
+3D Space type is not working using this package. 
 
 
 
