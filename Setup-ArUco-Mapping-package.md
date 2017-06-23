@@ -14,41 +14,9 @@ catkin_make
 1. Proper camera calibration strongly affects overall system accuracy. Aruco mapping expects calibration file in INI format.  
 
 Copy the camera calibration file in the INI format to `aruco_mapping/data` and name the calibration file `ardrone_front.ini`(since we are using front camera. You can change it to ardrone_bottom.ini if you are using bottom camera)  
-Here is the calibration code-   
  
-```
-# Prosilica camera intrinsics
-
-[image]
-
-width
-2448
-
-height
-2050
-
-[prosilica]
-
-camera matrix
-4827.93789 0.00000 1223.50000
-0.00000 4835.62362 1024.50000
-0.00000 0.00000 1.00000
-
-distortion
--0.41527 0.31874 -0.00197 0.00071 0.00000
-
-rectification
-1.00000 0.00000 0.00000
-0.00000 1.00000 0.00000
-0.00000 0.00000 1.00000
-
-projection
-4827.93789 0.00000 1223.50000 0.00000
-0.00000 4835.62362 1024.50000 0.00000
-0.00000 0.00000 1.00000 0.00000
-```  
   
-In order to calibrate your camera and get results in INI format, we can do it through `camera_calibrator` package.
+In order to calibrate your camera and get results in INI format, you can do it through `camera_calibrator` package.
 
 2. Edit the launch file `aruco_mapping.lauch` to remap to the camera of the AR drone and to point to your camera's calibration file.   
  
@@ -99,56 +67,11 @@ Third's marker position is computed with respect to second one and so on..
 
 In order to achieve successful mapping, every time when a new marker is detected, previous marker needs to be visible in the actual image to allow computing new marker's position. So, don't overdo the mutual distance between the markers  
 
-## aruco_mapping API  
-Node for Aruco Marker detection and mapping.  
+## Problems  
 
-### 1. Subscribed Topics
+Since this package uses OpenCV, which is a huge library  and it also runs ros visualiser, aruco-mapping and image_view, it is computationally expensive. Because of that you might face the problems like there will be delay in detecting the markers.  
 
-`image_raw` (sensor_msgs/Image)
--subscribe to camera image_raw  
-
-### 2. Published Topics
-
-`aruco_markers` (visualization_msgs/Marker)  
--publishes Marker for visualization purposes  
-    
-`aruco_poses` (aruco_mapping/ArucoMarker)  
--marker ID, visibility, relative and global poses  
-
-### 3. Parameters
-
-`calibration_file` (std_msgs/String)  
--path to txt file with camera calibration data in INI format  
-
-`num_of_markers` (std_msgs/UInt8)  
--Maximum number of markers to detect and track  
-
-`marker_size` (std_msgs/Double64)  
--Real marker size in meters  
-
-`space_type` (std_msgs/String)  
--plane/3D space type  
-
-`roi_allowed` (std_msgs/Bool)  
--ROI on/off flag  
-
-`roi_x` (std_msgs/UInt8)  
--ROI start x - coordinate  
-
-`roi_y` (std_msgs/UInt8)  
--ROI start y - coordinate  
-
-`roi_w` (std_msgs/UInt8)  
--ROI width  
-
-`roi_h` (std_msgs/UInt8)  
--ROI height  
-
-### 4. Provided tf Transforms  
-
-`world → camera_pose`  
--Global camera pose  
-
+ 
 
 
 
