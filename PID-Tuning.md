@@ -59,3 +59,5 @@ For Yaw:   _Kp = 1.0; Ki = 0.0; Kd = 0.0_;
 
 ![PID Tuning flow chart](https://github.com/eYSIP-2017/eYSIP-2017_Navigation-in-Indoor-Environments-using-drone/blob/master/Documents/Screen-Shot-2016-01-08-at-12.18.39-PM-e1457403174259.png)  
 PID Tuning flow chart
+  
+Refer to the [PID Controller wiki](https://en.wikipedia.org/wiki/PID_controller) for more information.
