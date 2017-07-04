@@ -49,10 +49,12 @@ Firstly, we set the Kd value. We gave some random value(0.1) and checked the sys
 
 In our project we have 4 parameters to which we have to set the PID values. Those are, 3-translation parameters (X, Y, Z) and one rotational parameter (Yaw). We set the PID values for all the 4 parameters and our PID values are:  
  
-For X:     _Kp = 0.3; Ki = 0.05; Kd = 0.4_;  
+For X:     _Kp = 0.075; Ki = 0.0075; Kd = 0.0125_;  
 
-For Y:     _Kp = 0.3; Ki = 0.05; Kd = 0.4_;  
+For Y:     _Kp = 0.075; Ki =  0.0075; Kd = 0.0125_;  
 
-For Z:     _Kp = 1; Ki = 0.1; Kd = 1_;  
+For Z:     _Kp = 0.15; Ki = 0.00125; Kd = 0.075_;  
 
-For Yaw:   _Kp = 0.6; Ki = 0.1; Kd = 0.05_;  
+For Yaw:   _Kp = 1.0; Ki = 0.0; Kd = 0.0_;  
+
+![PID Tuning flow chart](https://github.com/eYSIP-2017/eYSIP-2017_Navigation-in-Indoor-Environments-using-drone/blob/master/Documents/Screen-Shot-2016-01-08-at-12.18.39-PM-e1457403174259.png)
