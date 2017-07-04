@@ -20,4 +20,5 @@ NOTE: You can also use the launch file in the package that we have built. look a
 Run the following command
 ```
 roslaunch (your_package_name) simulator.launch
-```
+```  
+For more information refer to [http://wiki.ros.org/tum_simulator](Tum_simulator ROS wiki)
