@@ -11,4 +11,3 @@
     2. [[Creating 3D octomaps using Turtlebot|Creating 3D octomaps using Turtlebot]]
 7. 3D Navigation of Drone (Using  MoveIt!)
     1. [[Setup MoveIt! for Drone|Setup MoveIt! for Drone]]
-8. [[Worklog|Worklog]]
