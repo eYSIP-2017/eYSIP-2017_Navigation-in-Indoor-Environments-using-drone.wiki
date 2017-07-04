@@ -21,4 +21,4 @@ Run the following command
 ```
 roslaunch (your_package_name) simulator.launch
 ```  
-For more information refer to [tum_simulator ROS wiki](http://wiki.ros.org/tum_simulator)
+_Refer to_ [tum_simulator ROS wiki](http://wiki.ros.org/tum_simulator) _for more information._
