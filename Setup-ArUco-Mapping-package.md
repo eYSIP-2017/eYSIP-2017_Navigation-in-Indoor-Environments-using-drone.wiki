@@ -75,5 +75,10 @@ We used aruco markers to guide the drone to move from one place to another and w
    
 3D Space type is not working using this package. 
 
-_Refer to_ [Aruco_mapping ROS wiki](http://wiki.ros.org/aruco_mapping) _for more information._
+_Refer to_ [Aruco_mapping ROS wiki](http://wiki.ros.org/aruco_mapping) _for more information._  
+  
+  
+### Video Tutorials:  
+  
+Go through the video tutorials on [setting up and working of aruco_mapping package](https://www.youtube.com/watch?v=s-ZhCTD9w94&index=6&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90)
 
