@@ -21,4 +21,9 @@ Run the following command
 ```
 roslaunch (your_package_name) simulator.launch
 ```  
-_Refer to_ [tum_simulator ROS wiki](http://wiki.ros.org/tum_simulator) _for more information._
+_Refer to_ [tum_simulator ROS wiki](http://wiki.ros.org/tum_simulator) _for more information._  
+  
+  
+### Video Tutorial:  
+  
+Go through the video tutorial for [setting up the simulator](https://www.youtube.com/watch?v=9vwflVgpS88&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90)
