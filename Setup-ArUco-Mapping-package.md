@@ -80,5 +80,5 @@ _Refer to_ [Aruco_mapping ROS wiki](http://wiki.ros.org/aruco_mapping) _for more
   
 ### Video Tutorials:  
   
-Go through the video tutorials on [setting up and working of aruco_mapping package](https://www.youtube.com/watch?v=s-ZhCTD9w94&index=6&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90)
+Go through the video tutorials on [setting up and working with aruco_mapping package](https://www.youtube.com/watch?v=s-ZhCTD9w94&index=6&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90).
 
