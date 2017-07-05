@@ -7,7 +7,7 @@ Open the simulator, go to insert and place the marker(front or bottom) for the d
   
 Run the keyboard_teleop_key.py to control the drone and to get into PID mode.  
   
-`rosrun drone_application ardrone_teleop_key.py _aruco_front:=true` 
+`rosrun drone_application ardrone_teleop_key.py _aruco_front:=true _aruco_mapping:=false` 
   
 Run image_view to get the drone camera image and to detect the marker.  
   
