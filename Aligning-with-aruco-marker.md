@@ -34,4 +34,9 @@ To place the marker at bottom follow the below steps:
    
 Align the drone in front of the marker manually and start the PID mode. Once you start the PID mode, the drone starts to align itself with the marker(Tune the fine PID values to get the stable mode).  
 Refer to [PID Tuning](https://github.com/eYSIP-2017/eYSIP-2017_Navigation-in-Indoor-Environments-using-drone/wiki/PID-Tuning) for more information.
+   
   
+### Video Tutorial:  
+   
+  
+Go through the video tutorial for [Alignment of ar drone with aruco marker using PID in simulation](https://www.youtube.com/watch?v=Yoci9e_3Ur4&index=5&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90) and [Alignment of ar drone with aruco marker using PID in real (demo)](https://www.youtube.com/watch?v=Q2GwBIR4_pk&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90&index=14)
