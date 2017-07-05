@@ -21,7 +21,7 @@ If you are using the bottom camera and marker is positioned at bottom use-
   
 To place the marker at bottom follow the below steps:  
   
-- Open 'home' and press ctrl+H to view the hidden files(dot files).  
+- Open 'home' and press Ctrl+H to view the hidden files(dot files).  
  
 - go-to   .gazebo/models/marker_<i>  
   
