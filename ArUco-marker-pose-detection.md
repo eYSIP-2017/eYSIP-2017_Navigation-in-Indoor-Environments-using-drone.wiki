@@ -23,4 +23,9 @@ NOTE: You should be connected to the AR drone and the ardrone_autonomy node shou
 ***
 ### Reading the output
 This node publishes a `visualization_msgs/Marker` on the `/Estimated_marker` topic.
-You can Subscribe to this topic to get your location and orientation with respect to the ArUco marker.
+You can Subscribe to this topic to get your location and orientation with respect to the ArUco marker.  
+  
+  
+### Video Tutorial:  
+  
+Go through the video tutorial on [loading aruco marker to simulator](https://www.youtube.com/watch?v=Qlt-AtH9TY8&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90&index=3) and [Aruco marker pose detection](https://www.youtube.com/watch?v=ayY_NluTBVw&index=4&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90)
