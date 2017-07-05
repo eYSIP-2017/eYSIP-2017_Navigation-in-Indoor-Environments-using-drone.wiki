@@ -12,4 +12,10 @@ This is currently a hack as now the drone will not be shown in the simulation. A
 `roslaunch ardrone_autonomy ardrone.launch`  
 `rosrun drone_application ardrone_teleop_key.py _aruco_front:=false`  
 `roslaunch cvg_sim_gazebo spawn_quadrotoer.launch`  
-`rosrun rviz rviz`
+`rosrun rviz rviz`  
+  
+  
+  
+### Video Tutorials:  
+  
+Go through the video tutorials on [Emulating real ar drone in rviz ](https://www.youtube.com/watch?v=W7t_BQyy5vk&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90&index=13)
