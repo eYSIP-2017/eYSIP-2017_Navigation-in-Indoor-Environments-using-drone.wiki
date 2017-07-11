@@ -29,6 +29,14 @@ And yes, its hydro-devel for pal_vision_segmentation.
   
 You are now ready to detect ArUco markers in simulation and in the physical world. Please go to [finishing up the installation](#finishing-up-the-installation) if you want just this part. You can get the instructions to run ArUco detection in the [[ArUco marker pose detection|ArUco marker pose detection]] section.
 ***
+<a name="whycon"></a>
+### Installing packages for whycon markers
+```
+cd ~/catkin_ws/src
+git clone https://github.com/lrse/whycon.git
+```
+You are now ready to detect Whycon markers in simulation and in the physical world. Please go to [finishing up the installation](#finishing-up-the-installation) if you want just this part. You can get the instructions to run Whycon following in the [[Aligning with whycon marker|Aligning with whycon marker]] section.
+***
 <a name="navigation_pack"></a>
 ### Installing the navigation package
 This includes the teleoperation using a keyboard, interface to tune PID for alignment to ArUco.
