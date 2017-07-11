@@ -1,4 +1,4 @@
-#### We are assuming that you have already installed the necessary packages for this, like- ardrone_autonomy and tum_simulator, whycon and have the whycon models and implemented the PID code.   
+#### We are assuming that you have already installed the necessary packages for this, like- ardrone_autonomy and tum_simulator, whycon and have the whycon models and implemented the PID code.
   
 Aligning drone with whycon is same is doing with aruco marker.  
   
